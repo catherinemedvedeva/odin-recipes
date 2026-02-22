@@ -1,1 +1,1 @@
-# odin-recipes
+That's my first project and it's gonna be demonstarting my HTML skills
